@@ -3,10 +3,17 @@
     "source_id": "sast",
     "name": "空间科学与技术学院",
     "url": "https://sast.xidian.edu.cn/index/tzgg.htm",
-    "last_scraped": "2026-11-29T20:12:20.703303Z",
-    "total_notices": 147
+    "last_scraped": "2026-11-30T07:22:02.065347Z",
+    "total_notices": 148
   },
   "notices": [
+    {
+      "id": "sast:24127",
+      "source_id": "sast",
+      "title": "科研协作项目公示信息",
+      "url": "https://sast.xidian.edu.cn/info/1014/24127.htm",
+      "date": "2026-11-27"
+    },
     {
       "id": "sast:24077",
       "source_id": "sast",

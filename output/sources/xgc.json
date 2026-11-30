@@ -3,10 +3,24 @@
     "source_id": "xgc",
     "name": "学生工作处",
     "url": "https://xgc.xidian.edu.cn/tzgg1.htm",
-    "last_scraped": "2026-11-29T20:12:14.486304Z",
-    "total_notices": 141
+    "last_scraped": "2026-11-30T07:21:42.247206Z",
+    "total_notices": 143
   },
   "notices": [
+    {
+      "id": "xgc:14594",
+      "source_id": "xgc",
+      "title": "关于开展2026年冬寒补助申请工作的补充通知",
+      "url": "https://xgc.xidian.edu.cn/info/1033/14594.htm",
+      "date": "2026-11-30"
+    },
+    {
+      "id": "xgc:14584",
+      "source_id": "xgc",
+      "title": "关于对2026年社会奖助学金拟推荐学生名单进行公示的通知",
+      "url": "https://xgc.xidian.edu.cn/info/1033/14584.htm",
+      "date": "2026-11-30"
+    },
     {
       "id": "xgc:14574",
       "source_id": "xgc",

@@ -3,10 +3,24 @@
     "source_id": "bksy",
     "name": "本科生院",
     "url": "https://bksy.xidian.edu.cn/tzgg.htm",
-    "last_scraped": "2026-11-29T20:12:15.687725Z",
-    "total_notices": 495
+    "last_scraped": "2026-11-30T07:21:48.217040Z",
+    "total_notices": 497
   },
   "notices": [
+    {
+      "id": "bksy:37272",
+      "source_id": "bksy",
+      "title": "关于开展2026年冬寒补助申请工作的补充通知",
+      "url": "https://bksy.xidian.edu.cn/info/1003/37272.htm",
+      "date": "2026-11-30"
+    },
+    {
+      "id": "bksy:37242",
+      "source_id": "bksy",
+      "title": "关于对2026年社会奖助学金拟推荐学生名单进行公示的...",
+      "url": "https://bksy.xidian.edu.cn/info/1003/37242.htm",
+      "date": "2026-11-30"
+    },
     {
       "id": "bksy:37032",
       "source_id": "bksy",
