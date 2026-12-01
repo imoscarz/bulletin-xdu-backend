@@ -3,10 +3,24 @@
     "source_id": "sme",
     "name": "集成电路学部",
     "url": "https://sme.xidian.edu.cn/plus/list.php?tid=6",
-    "last_scraped": "2026-11-30T07:22:44.655684Z",
-    "total_notices": 345
+    "last_scraped": "2026-12-01T01:33:03.568165Z",
+    "total_notices": 348
   },
   "notices": [
+    {
+      "id": "sme:3824",
+      "source_id": "sme",
+      "title": "科研协作信息公示",
+      "url": "https://sme.xidian.edu.cn/html/tzgg/keyangongshi/2026/1201/3824.html",
+      "date": "2026-11-30"
+    },
+    {
+      "id": "sme:3822",
+      "source_id": "sme",
+      "title": "科研协作信息公示",
+      "url": "https://sme.xidian.edu.cn/html/tzgg/keyangongshi/2026/1201/3822.html",
+      "date": "2026-11-27"
+    },
     {
       "id": "sme:3821",
       "source_id": "sme",
@@ -34,6 +48,13 @@
       "title": "科研协作信息公示",
       "url": "https://sme.xidian.edu.cn/html/tzgg/keyangongshi/2026/1126/3818.html",
       "date": "2026-11-26"
+    },
+    {
+      "id": "sme:3823",
+      "source_id": "sme",
+      "title": "科研协作信息公示",
+      "url": "https://sme.xidian.edu.cn/html/tzgg/keyangongshi/2026/1201/3823.html",
+      "date": "2026-11-25"
     },
     {
       "id": "sme:3816",

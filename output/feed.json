@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T07:22:44.678996+00:00",
-  "total_notices": 3950,
+  "generated_at": "2026-12-01T01:33:03.587669+00:00",
+  "total_notices": 3955,
   "content_limit": 5000,
   "notices": [
     {
@@ -20,12 +20,36 @@
       "source_name": "学生工作处"
     },
     {
+      "id": "ste:16916",
+      "source_id": "ste",
+      "title": "科研协作项目公示信息",
+      "url": "https://ste.xidian.edu.cn/info/1338/16916.htm",
+      "date": "2026-11-30",
+      "source_name": "通信工程学院"
+    },
+    {
       "id": "soe:18585",
       "source_id": "soe",
       "title": "科研协作项目公示-20261130-1",
       "url": "https://soe.xidian.edu.cn/info/1095/18585.htm",
       "date": "2026-11-30",
       "source_name": "光电工程学院"
+    },
+    {
+      "id": "sme:3824",
+      "source_id": "sme",
+      "title": "科研协作信息公示",
+      "url": "https://sme.xidian.edu.cn/html/tzgg/keyangongshi/2026/1201/3824.html",
+      "date": "2026-11-30",
+      "source_name": "集成电路学部"
+    },
+    {
+      "id": "phy:12763",
+      "source_id": "phy",
+      "title": "科研协作项目公示信息20261130-1",
+      "url": "https://phy.xidian.edu.cn/info/1012/12763.htm",
+      "date": "2026-11-30",
+      "source_name": "物理与光电工程学院"
     },
     {
       "id": "bksy:37272",
@@ -58,6 +82,14 @@
       "url": "https://soe.xidian.edu.cn/info/1095/18575.htm",
       "date": "2026-11-27",
       "source_name": "光电工程学院"
+    },
+    {
+      "id": "sme:3822",
+      "source_id": "sme",
+      "title": "科研协作信息公示",
+      "url": "https://sme.xidian.edu.cn/html/tzgg/keyangongshi/2026/1201/3822.html",
+      "date": "2026-11-27",
+      "source_name": "集成电路学部"
     },
     {
       "id": "sme:3821",
@@ -218,6 +250,14 @@
       "url": "https://ste.xidian.edu.cn/info/1338/16886.htm",
       "date": "2026-11-25",
       "source_name": "通信工程学院"
+    },
+    {
+      "id": "sme:3823",
+      "source_id": "sme",
+      "title": "科研协作信息公示",
+      "url": "https://sme.xidian.edu.cn/html/tzgg/keyangongshi/2026/1201/3823.html",
+      "date": "2026-11-25",
+      "source_name": "集成电路学部"
     },
     {
       "id": "sme:3816",
