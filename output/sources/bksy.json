@@ -3,10 +3,17 @@
     "source_id": "bksy",
     "name": "本科生院",
     "url": "https://bksy.xidian.edu.cn/tzgg.htm",
-    "last_scraped": "2026-12-01T01:32:33.661681Z",
-    "total_notices": 497
+    "last_scraped": "2026-12-02T01:46:57.959307Z",
+    "total_notices": 498
   },
   "notices": [
+    {
+      "id": "bksy:37282",
+      "source_id": "bksy",
+      "title": "关于开展2026年“本科生校长奖”评选工作的通知",
+      "url": "https://bksy.xidian.edu.cn/info/1003/37282.htm",
+      "date": "2026-12-01"
+    },
     {
       "id": "bksy:37272",
       "source_id": "bksy",

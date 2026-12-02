@@ -1,8 +1,96 @@
 {
-  "generated_at": "2026-12-01T01:33:03.587669+00:00",
-  "total_notices": 3955,
+  "generated_at": "2026-12-02T01:47:29.122867+00:00",
+  "total_notices": 3966,
   "content_limit": 5000,
   "notices": [
+    {
+      "id": "xgc:14604",
+      "source_id": "xgc",
+      "title": "关于开展2026年“本科生校长奖”评选工作的通知",
+      "url": "https://xgc.xidian.edu.cn/info/1033/14604.htm",
+      "date": "2026-12-01",
+      "source_name": "学生工作处"
+    },
+    {
+      "id": "soe:18615",
+      "source_id": "soe",
+      "title": "科研协作项目公示-20261201-1",
+      "url": "https://soe.xidian.edu.cn/info/1095/18615.htm",
+      "date": "2026-12-01",
+      "source_name": "光电工程学院"
+    },
+    {
+      "id": "soe:18605",
+      "source_id": "soe",
+      "title": "光电工程学院2026年（秋季）研究生学业奖学金名单公示",
+      "url": "https://soe.xidian.edu.cn/info/1095/18605.htm",
+      "date": "2026-12-01",
+      "source_name": "光电工程学院"
+    },
+    {
+      "id": "sme:3830",
+      "source_id": "sme",
+      "title": "科研协作信息公示",
+      "url": "https://sme.xidian.edu.cn/html/tzgg/keyangongshi/2026/1202/3830.html",
+      "date": "2026-12-01",
+      "source_name": "集成电路学部"
+    },
+    {
+      "id": "sme:3829",
+      "source_id": "sme",
+      "title": "科研协作信息公示",
+      "url": "https://sme.xidian.edu.cn/html/tzgg/keyangongshi/2026/1202/3829.html",
+      "date": "2026-12-01",
+      "source_name": "集成电路学部"
+    },
+    {
+      "id": "sme:3828",
+      "source_id": "sme",
+      "title": "科研协作信息公示",
+      "url": "https://sme.xidian.edu.cn/html/tzgg/keyangongshi/2026/1202/3828.html",
+      "date": "2026-12-01",
+      "source_name": "集成电路学部"
+    },
+    {
+      "id": "sme:3827",
+      "source_id": "sme",
+      "title": "集成电路学部2025～2026学年研究生评优结果的公示",
+      "url": "https://sme.xidian.edu.cn/html/tzgg/2026/1201/3827.html",
+      "date": "2026-12-01",
+      "source_name": "集成电路学部"
+    },
+    {
+      "id": "sme:3826",
+      "source_id": "sme",
+      "title": "集成电路学部关于开展2026-2027学年第二学期部分本科课程初任教师选聘工作的通知",
+      "url": "https://sme.xidian.edu.cn/html/tzgg/js/2026/1201/3826.html",
+      "date": "2026-12-01",
+      "source_name": "集成电路学部"
+    },
+    {
+      "id": "sme:3825",
+      "source_id": "sme",
+      "title": "集成电路学部2026-2027学年研究生新生学业奖学金的公示",
+      "url": "https://sme.xidian.edu.cn/html/tzgg/jx/2026/1201/3825.html",
+      "date": "2026-12-01",
+      "source_name": "集成电路学部"
+    },
+    {
+      "id": "phy:12783",
+      "source_id": "phy",
+      "title": "科研协作项目公示信息20261201-1",
+      "url": "https://phy.xidian.edu.cn/info/1012/12783.htm",
+      "date": "2026-12-01",
+      "source_name": "物理与光电工程学院"
+    },
+    {
+      "id": "bksy:37282",
+      "source_id": "bksy",
+      "title": "关于开展2026年“本科生校长奖”评选工作的通知",
+      "url": "https://bksy.xidian.edu.cn/info/1003/37282.htm",
+      "date": "2026-12-01",
+      "source_name": "本科生院"
+    },
     {
       "id": "xgc:14594",
       "source_id": "xgc",

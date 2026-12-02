@@ -3,10 +3,52 @@
     "source_id": "sme",
     "name": "集成电路学部",
     "url": "https://sme.xidian.edu.cn/plus/list.php?tid=6",
-    "last_scraped": "2026-12-01T01:33:03.568165Z",
-    "total_notices": 348
+    "last_scraped": "2026-12-02T01:47:29.101717Z",
+    "total_notices": 354
   },
   "notices": [
+    {
+      "id": "sme:3830",
+      "source_id": "sme",
+      "title": "科研协作信息公示",
+      "url": "https://sme.xidian.edu.cn/html/tzgg/keyangongshi/2026/1202/3830.html",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "sme:3829",
+      "source_id": "sme",
+      "title": "科研协作信息公示",
+      "url": "https://sme.xidian.edu.cn/html/tzgg/keyangongshi/2026/1202/3829.html",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "sme:3828",
+      "source_id": "sme",
+      "title": "科研协作信息公示",
+      "url": "https://sme.xidian.edu.cn/html/tzgg/keyangongshi/2026/1202/3828.html",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "sme:3827",
+      "source_id": "sme",
+      "title": "集成电路学部2025～2026学年研究生评优结果的公示",
+      "url": "https://sme.xidian.edu.cn/html/tzgg/2026/1201/3827.html",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "sme:3826",
+      "source_id": "sme",
+      "title": "集成电路学部关于开展2026-2027学年第二学期部分本科课程初任教师选聘工作的通知",
+      "url": "https://sme.xidian.edu.cn/html/tzgg/js/2026/1201/3826.html",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "sme:3825",
+      "source_id": "sme",
+      "title": "集成电路学部2026-2027学年研究生新生学业奖学金的公示",
+      "url": "https://sme.xidian.edu.cn/html/tzgg/jx/2026/1201/3825.html",
+      "date": "2026-12-01"
+    },
     {
       "id": "sme:3824",
       "source_id": "sme",

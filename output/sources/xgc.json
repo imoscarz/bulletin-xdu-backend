@@ -3,10 +3,17 @@
     "source_id": "xgc",
     "name": "学生工作处",
     "url": "https://xgc.xidian.edu.cn/tzgg1.htm",
-    "last_scraped": "2026-12-01T01:32:32.433483Z",
-    "total_notices": 143
+    "last_scraped": "2026-12-02T01:46:56.649352Z",
+    "total_notices": 144
   },
   "notices": [
+    {
+      "id": "xgc:14604",
+      "source_id": "xgc",
+      "title": "关于开展2026年“本科生校长奖”评选工作的通知",
+      "url": "https://xgc.xidian.edu.cn/info/1033/14604.htm",
+      "date": "2026-12-01"
+    },
     {
       "id": "xgc:14594",
       "source_id": "xgc",
