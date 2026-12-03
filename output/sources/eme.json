@@ -3,10 +3,17 @@
     "source_id": "eme",
     "name": "机电工程学院",
     "url": "https://eme.xidian.edu.cn/tz.htm",
-    "last_scraped": "2026-12-02T01:47:01.683293Z",
-    "total_notices": 201
+    "last_scraped": "2026-12-03T06:43:16.683200Z",
+    "total_notices": 202
   },
   "notices": [
+    {
+      "id": "eme:17196",
+      "source_id": "eme",
+      "title": "机电工程学院2026年创维栋梁计划奖学金补充公示",
+      "url": "https://eme.xidian.edu.cn/info/1012/17196.htm",
+      "date": "2026-12-03"
+    },
     {
       "id": "eme:17146",
       "source_id": "eme",

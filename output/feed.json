@@ -1,8 +1,48 @@
 {
-  "generated_at": "2026-12-02T01:47:29.122867+00:00",
-  "total_notices": 3966,
+  "generated_at": "2026-12-03T06:43:47.873174+00:00",
+  "total_notices": 3971,
   "content_limit": 5000,
   "notices": [
+    {
+      "id": "sme:3832",
+      "source_id": "sme",
+      "title": "科研协作信息公示",
+      "url": "https://sme.xidian.edu.cn/html/tzgg/keyangongshi/2026/1203/3832.html",
+      "date": "2026-12-03",
+      "source_name": "集成电路学部"
+    },
+    {
+      "id": "eme:17196",
+      "source_id": "eme",
+      "title": "机电工程学院2026年创维栋梁计划奖学金补充公示",
+      "url": "https://eme.xidian.edu.cn/info/1012/17196.htm",
+      "date": "2026-12-03",
+      "source_name": "机电工程学院"
+    },
+    {
+      "id": "xdwy:11784",
+      "source_id": "xdwy",
+      "title": "关于开展2026年度高等学历继续教育校外教学点年报年检工作的通知",
+      "url": "https://xdwy.xidian.edu.cn/info/1194/11784.htm",
+      "date": "2026-12-02",
+      "source_name": "网络与继续教育学院"
+    },
+    {
+      "id": "sme:3831",
+      "source_id": "sme",
+      "title": "科研协作信息公示",
+      "url": "https://sme.xidian.edu.cn/html/tzgg/keyangongshi/2026/1203/3831.html",
+      "date": "2026-12-02",
+      "source_name": "集成电路学部"
+    },
+    {
+      "id": "jgrsrc:18918",
+      "source_id": "jgrsrc",
+      "title": "关于西安电子科技大学非教师岗位2027届校园招聘的有关公告",
+      "url": "https://jgrsrc.xidian.edu.cn/info/1067/18918.htm",
+      "date": "2026-12-02",
+      "source_name": "人才招聘"
+    },
     {
       "id": "xgc:14604",
       "source_id": "xgc",

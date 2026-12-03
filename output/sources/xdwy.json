@@ -3,10 +3,17 @@
     "source_id": "xdwy",
     "name": "网络与继续教育学院",
     "url": "https://xdwy.xidian.edu.cn/tzgg.htm",
-    "last_scraped": "2026-12-02T01:47:08.986691Z",
-    "total_notices": 126
+    "last_scraped": "2026-12-03T06:43:24.980351Z",
+    "total_notices": 127
   },
   "notices": [
+    {
+      "id": "xdwy:11784",
+      "source_id": "xdwy",
+      "title": "关于开展2026年度高等学历继续教育校外教学点年报年检工作的通知",
+      "url": "https://xdwy.xidian.edu.cn/info/1194/11784.htm",
+      "date": "2026-12-02"
+    },
     {
       "id": "xdwy:11674",
       "source_id": "xdwy",
