@@ -3,10 +3,17 @@
     "source_id": "phy",
     "name": "物理与光电工程学院",
     "url": "https://phy.xidian.edu.cn/tzgg.htm",
-    "last_scraped": "2026-12-04T07:38:39.447419Z",
-    "total_notices": 165
+    "last_scraped": "2026-12-04T20:32:42.980626Z",
+    "total_notices": 166
   },
   "notices": [
+    {
+      "id": "phy:12803",
+      "source_id": "phy",
+      "title": "物理学院关于2026年“筑梦奖学金”拟推荐候选人公示",
+      "url": "https://phy.xidian.edu.cn/info/1012/12803.htm",
+      "date": "2026-12-04"
+    },
     {
       "id": "phy:12783",
       "source_id": "phy",
