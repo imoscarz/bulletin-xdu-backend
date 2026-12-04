@@ -3,10 +3,17 @@
     "source_id": "ygb",
     "name": "党委研究生工作部",
     "url": "https://ygb.xidian.edu.cn/tzgg.htm",
-    "last_scraped": "2026-12-03T06:43:28.430006Z",
-    "total_notices": 96
+    "last_scraped": "2026-12-04T07:39:24.435044Z",
+    "total_notices": 97
   },
   "notices": [
+    {
+      "id": "ygb:14593",
+      "source_id": "ygb",
+      "title": "2026年研究生校长奖评选通知",
+      "url": "https://ygb.xidian.edu.cn/info/1036/14593.htm",
+      "date": "2026-12-04"
+    },
     {
       "id": "ygb:14103",
       "source_id": "ygb",
