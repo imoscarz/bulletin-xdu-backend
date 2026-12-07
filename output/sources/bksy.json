@@ -3,10 +3,24 @@
     "source_id": "bksy",
     "name": "本科生院",
     "url": "https://bksy.xidian.edu.cn/tzgg.htm",
-    "last_scraped": "2026-12-06T20:09:12.756865Z",
-    "total_notices": 498
+    "last_scraped": "2026-12-07T07:18:11.236427Z",
+    "total_notices": 500
   },
   "notices": [
+    {
+      "id": "bksy:37352",
+      "source_id": "bksy",
+      "title": "关于做好2026~2027学年第一学期期末考试工作的通知",
+      "url": "https://bksy.xidian.edu.cn/info/1003/37352.htm",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "bksy:37342",
+      "source_id": "bksy",
+      "title": "关于2026年秋季计算机应用  “实验实践能力达标测试...",
+      "url": "https://bksy.xidian.edu.cn/info/1003/37342.htm",
+      "date": "2026-12-07"
+    },
     {
       "id": "bksy:37282",
       "source_id": "bksy",

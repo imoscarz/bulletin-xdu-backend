@@ -3,10 +3,24 @@
     "source_id": "jwc",
     "name": "教务处",
     "url": "https://jwc.xidian.edu.cn/tzgg.htm",
-    "last_scraped": "2026-12-06T20:08:59.870377Z",
-    "total_notices": 130
+    "last_scraped": "2026-12-07T07:17:43.620250Z",
+    "total_notices": 132
   },
   "notices": [
+    {
+      "id": "jwc:24243",
+      "source_id": "jwc",
+      "title": "关于做好2026~2027学年第一学期期末考试工作的通知",
+      "url": "https://jwc.xidian.edu.cn/info/1012/24243.htm",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "jwc:24233",
+      "source_id": "jwc",
+      "title": "关于2026年秋季计算机应用  “实验实践能力达标测试（C1-1）级”补测的通知",
+      "url": "https://jwc.xidian.edu.cn/info/1012/24233.htm",
+      "date": "2026-12-07"
+    },
     {
       "id": "jwc:24033",
       "source_id": "jwc",

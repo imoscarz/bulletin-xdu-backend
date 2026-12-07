@@ -1,8 +1,48 @@
 {
-  "generated_at": "2026-12-06T20:09:37.673012+00:00",
-  "total_notices": 3991,
+  "generated_at": "2026-12-07T07:18:57.037311+00:00",
+  "total_notices": 3997,
   "content_limit": 5000,
   "notices": [
+    {
+      "id": "soe:18635",
+      "source_id": "soe",
+      "title": "科研协作项目公示-20261207-1",
+      "url": "https://soe.xidian.edu.cn/info/1095/18635.htm",
+      "date": "2026-12-07",
+      "source_name": "光电工程学院"
+    },
+    {
+      "id": "jwc:24243",
+      "source_id": "jwc",
+      "title": "关于做好2026~2027学年第一学期期末考试工作的通知",
+      "url": "https://jwc.xidian.edu.cn/info/1012/24243.htm",
+      "date": "2026-12-07",
+      "source_name": "教务处"
+    },
+    {
+      "id": "jwc:24233",
+      "source_id": "jwc",
+      "title": "关于2026年秋季计算机应用  “实验实践能力达标测试（C1-1）级”补测的通知",
+      "url": "https://jwc.xidian.edu.cn/info/1012/24233.htm",
+      "date": "2026-12-07",
+      "source_name": "教务处"
+    },
+    {
+      "id": "bksy:37352",
+      "source_id": "bksy",
+      "title": "关于做好2026~2027学年第一学期期末考试工作的通知",
+      "url": "https://bksy.xidian.edu.cn/info/1003/37352.htm",
+      "date": "2026-12-07",
+      "source_name": "本科生院"
+    },
+    {
+      "id": "bksy:37342",
+      "source_id": "bksy",
+      "title": "关于2026年秋季计算机应用  “实验实践能力达标测试...",
+      "url": "https://bksy.xidian.edu.cn/info/1003/37342.htm",
+      "date": "2026-12-07",
+      "source_name": "本科生院"
+    },
     {
       "id": "ygb:14593",
       "source_id": "ygb",
@@ -210,6 +250,14 @@
       "url": "https://xgc.xidian.edu.cn/info/1033/14604.htm",
       "date": "2026-12-01",
       "source_name": "学生工作处"
+    },
+    {
+      "id": "ste:16946",
+      "source_id": "ste",
+      "title": "科研协作项目公示信息",
+      "url": "https://ste.xidian.edu.cn/info/1338/16946.htm",
+      "date": "2026-12-01",
+      "source_name": "通信工程学院"
     },
     {
       "id": "soe:18615",
