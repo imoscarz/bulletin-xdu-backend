@@ -3,10 +3,17 @@
     "source_id": "xgc",
     "name": "学生工作处",
     "url": "https://xgc.xidian.edu.cn/tzgg1.htm",
-    "last_scraped": "2026-12-08T01:39:16.724272Z",
-    "total_notices": 144
+    "last_scraped": "2026-12-08T17:56:28.179131Z",
+    "total_notices": 145
   },
   "notices": [
+    {
+      "id": "xgc:14624",
+      "source_id": "xgc",
+      "title": "关于对2026年冬寒补助拟推荐名单（第二批）进行公示的通知",
+      "url": "https://xgc.xidian.edu.cn/info/1033/14624.htm",
+      "date": "2026-12-08"
+    },
     {
       "id": "xgc:14604",
       "source_id": "xgc",

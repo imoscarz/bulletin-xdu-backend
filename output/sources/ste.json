@@ -3,10 +3,17 @@
     "source_id": "ste",
     "name": "通信工程学院",
     "url": "https://ste.xidian.edu.cn/tzgg.htm",
-    "last_scraped": "2026-12-08T01:39:37.716949Z",
-    "total_notices": 203
+    "last_scraped": "2026-12-08T17:56:47.256385Z",
+    "total_notices": 204
   },
   "notices": [
+    {
+      "id": "ste:16956",
+      "source_id": "ste",
+      "title": "通信工程学院2027年第一批攻读博士学位研究生招生复试工作安排的通知",
+      "url": "https://ste.xidian.edu.cn/info/1337/16956.htm",
+      "date": "2026-12-08"
+    },
     {
       "id": "ste:16946",
       "source_id": "ste",

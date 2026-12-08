@@ -3,10 +3,17 @@
     "source_id": "cs",
     "name": "计算机科学与技术学院",
     "url": "https://cs.xidian.edu.cn/tzgg.htm",
-    "last_scraped": "2026-12-08T01:39:02.687142Z",
-    "total_notices": 154
+    "last_scraped": "2026-12-08T17:56:12.528540Z",
+    "total_notices": 155
   },
   "notices": [
+    {
+      "id": "cs:26754",
+      "source_id": "cs",
+      "title": "计算机科学与技术学院关于2026年研究生指导教师资格认定通过名单的公示",
+      "url": "https://cs.xidian.edu.cn/info/1003/26754.htm",
+      "date": "2026-12-08"
+    },
     {
       "id": "cs:26594",
       "source_id": "cs",

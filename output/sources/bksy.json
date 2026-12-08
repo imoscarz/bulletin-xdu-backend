@@ -3,10 +3,17 @@
     "source_id": "bksy",
     "name": "本科生院",
     "url": "https://bksy.xidian.edu.cn/tzgg.htm",
-    "last_scraped": "2026-12-08T01:39:18.135886Z",
-    "total_notices": 500
+    "last_scraped": "2026-12-08T17:56:29.482885Z",
+    "total_notices": 501
   },
   "notices": [
+    {
+      "id": "bksy:37362",
+      "source_id": "bksy",
+      "title": "关于对2026年冬寒补助拟推荐名单（第二批）进行公示...",
+      "url": "https://bksy.xidian.edu.cn/info/1003/37362.htm",
+      "date": "2026-12-08"
+    },
     {
       "id": "bksy:37352",
       "source_id": "bksy",
