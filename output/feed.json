@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07T07:18:57.037311+00:00",
-  "total_notices": 3997,
+  "generated_at": "2026-12-08T01:39:50.390740+00:00",
+  "total_notices": 4001,
   "content_limit": 5000,
   "notices": [
     {
@@ -10,6 +10,38 @@
       "url": "https://soe.xidian.edu.cn/info/1095/18635.htm",
       "date": "2026-12-07",
       "source_name": "光电工程学院"
+    },
+    {
+      "id": "sme:3850",
+      "source_id": "sme",
+      "title": "科研协作信息公示",
+      "url": "https://sme.xidian.edu.cn/html/tzgg/keyangongshi/2026/1207/3850.html",
+      "date": "2026-12-07",
+      "source_name": "集成电路学部"
+    },
+    {
+      "id": "sme:3849",
+      "source_id": "sme",
+      "title": "科研协作信息公示",
+      "url": "https://sme.xidian.edu.cn/html/tzgg/keyangongshi/2026/1207/3849.html",
+      "date": "2026-12-07",
+      "source_name": "集成电路学部"
+    },
+    {
+      "id": "sme:3848",
+      "source_id": "sme",
+      "title": "科研协作信息公示",
+      "url": "https://sme.xidian.edu.cn/html/tzgg/keyangongshi/2026/1207/3848.html",
+      "date": "2026-12-07",
+      "source_name": "集成电路学部"
+    },
+    {
+      "id": "phy:12833",
+      "source_id": "phy",
+      "title": "科研协作项目公示信息20261207-1",
+      "url": "https://phy.xidian.edu.cn/info/1012/12833.htm",
+      "date": "2026-12-07",
+      "source_name": "物理与光电工程学院"
     },
     {
       "id": "jwc:24243",
