@@ -1,8 +1,16 @@
 {
-  "generated_at": "2026-12-09T03:33:55.487488+00:00",
-  "total_notices": 4010,
+  "generated_at": "2026-12-09T20:19:53.455343+00:00",
+  "total_notices": 4012,
   "content_limit": 5000,
   "notices": [
+    {
+      "id": "ste:16976",
+      "source_id": "ste",
+      "title": "科研协作项目公示信息",
+      "url": "https://ste.xidian.edu.cn/info/1338/16976.htm",
+      "date": "2026-12-09",
+      "source_name": "通信工程学院"
+    },
     {
       "id": "eme:17296",
       "source_id": "eme",
@@ -18,6 +26,14 @@
       "url": "https://xgc.xidian.edu.cn/info/1033/14624.htm",
       "date": "2026-12-08",
       "source_name": "学生工作处"
+    },
+    {
+      "id": "ste:16966",
+      "source_id": "ste",
+      "title": "科研协作项目公示信息",
+      "url": "https://ste.xidian.edu.cn/info/1338/16966.htm",
+      "date": "2026-12-08",
+      "source_name": "通信工程学院"
     },
     {
       "id": "ste:16956",
