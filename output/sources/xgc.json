@@ -3,10 +3,24 @@
     "source_id": "xgc",
     "name": "学生工作处",
     "url": "https://xgc.xidian.edu.cn/tzgg1.htm",
-    "last_scraped": "2026-12-09T20:19:16.342602Z",
-    "total_notices": 145
+    "last_scraped": "2026-12-10T13:54:13.067183Z",
+    "total_notices": 147
   },
   "notices": [
+    {
+      "id": "xgc:14654",
+      "source_id": "xgc",
+      "title": "关于开展2026年返乡交通补贴专项困难补助工作的通知",
+      "url": "https://xgc.xidian.edu.cn/info/1033/14654.htm",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "xgc:14644",
+      "source_id": "xgc",
+      "title": "关于开展2026年“筑梦行动”AI深度应用专项资助工作的通知",
+      "url": "https://xgc.xidian.edu.cn/info/1033/14644.htm",
+      "date": "2026-12-10"
+    },
     {
       "id": "xgc:14624",
       "source_id": "xgc",

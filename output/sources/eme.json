@@ -3,10 +3,24 @@
     "source_id": "eme",
     "name": "机电工程学院",
     "url": "https://eme.xidian.edu.cn/tz.htm",
-    "last_scraped": "2026-12-09T20:19:22.975599Z",
-    "total_notices": 208
+    "last_scraped": "2026-12-10T13:54:20.017988Z",
+    "total_notices": 210
   },
   "notices": [
+    {
+      "id": "eme:17346",
+      "source_id": "eme",
+      "title": "科研协作项目公示信息",
+      "url": "https://eme.xidian.edu.cn/info/1012/17346.htm",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "eme:17326",
+      "source_id": "eme",
+      "title": "机电工程学院2026年小米奖学金补充公示",
+      "url": "https://eme.xidian.edu.cn/info/1012/17326.htm",
+      "date": "2026-12-10"
+    },
     {
       "id": "eme:17296",
       "source_id": "eme",

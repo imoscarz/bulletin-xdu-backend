@@ -3,10 +3,17 @@
     "source_id": "jsfz",
     "name": "教师发展中心",
     "url": "https://jsfz.xidian.edu.cn/tzgg.htm",
-    "last_scraped": "2026-12-09T20:19:36.119804Z",
-    "total_notices": 144
+    "last_scraped": "2026-12-10T13:54:38.471253Z",
+    "total_notices": 145
   },
   "notices": [
+    {
+      "id": "jsfz:12772",
+      "source_id": "jsfz",
+      "title": "关于2026年西安电子科技大学实验类教师教学竞赛拟获奖名单的公示",
+      "url": "https://jsfz.xidian.edu.cn/info/1022/12772.htm",
+      "date": "2026-12-10"
+    },
     {
       "id": "jsfz:12752",
       "source_id": "jsfz",

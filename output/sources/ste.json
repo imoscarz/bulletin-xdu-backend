@@ -3,10 +3,24 @@
     "source_id": "ste",
     "name": "通信工程学院",
     "url": "https://ste.xidian.edu.cn/tzgg.htm",
-    "last_scraped": "2026-12-09T20:19:37.504099Z",
-    "total_notices": 206
+    "last_scraped": "2026-12-10T13:54:40.501665Z",
+    "total_notices": 208
   },
   "notices": [
+    {
+      "id": "ste:16996",
+      "source_id": "ste",
+      "title": "关于中英合作办学英语学习能力奖学金评选工作结果的公示",
+      "url": "https://ste.xidian.edu.cn/info/1365/16996.htm",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "ste:16986",
+      "source_id": "ste",
+      "title": "通信工程学院关于组织申报2026年度院级教育教学改革研究项目的通知",
+      "url": "https://ste.xidian.edu.cn/info/1336/16986.htm",
+      "date": "2026-12-10"
+    },
     {
       "id": "ste:16976",
       "source_id": "ste",
