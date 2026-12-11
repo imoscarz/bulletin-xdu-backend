@@ -1,8 +1,32 @@
 {
-  "generated_at": "2026-12-10T13:54:58.149241+00:00",
-  "total_notices": 4027,
+  "generated_at": "2026-12-11T09:02:13.940680+00:00",
+  "total_notices": 4030,
   "content_limit": 5000,
   "notices": [
+    {
+      "id": "xdwy:11884",
+      "source_id": "xdwy",
+      "title": "关于2026年秋季学期毕业论文（设计） 题目选择的通知",
+      "url": "https://xdwy.xidian.edu.cn/info/1194/11884.htm",
+      "date": "2026-12-11",
+      "source_name": "网络与继续教育学院"
+    },
+    {
+      "id": "sme:3854",
+      "source_id": "sme",
+      "title": "集成电路学部关于2026-2027学年第二学期本科课程初任教师选聘结果的公示",
+      "url": "https://sme.xidian.edu.cn/html/tzgg/js/2026/1211/3854.html",
+      "date": "2026-12-11",
+      "source_name": "集成电路学部"
+    },
+    {
+      "id": "phy:12863",
+      "source_id": "phy",
+      "title": "科研协作项目公示信息20261211-1",
+      "url": "https://phy.xidian.edu.cn/info/1012/12863.htm",
+      "date": "2026-12-11",
+      "source_name": "物理与光电工程学院"
+    },
     {
       "id": "xgc:14654",
       "source_id": "xgc",

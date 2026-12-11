@@ -3,10 +3,17 @@
     "source_id": "sme",
     "name": "集成电路学部",
     "url": "https://sme.xidian.edu.cn/plus/list.php?tid=6",
-    "last_scraped": "2026-12-10T13:54:58.132336Z",
-    "total_notices": 374
+    "last_scraped": "2026-12-11T09:02:13.917195Z",
+    "total_notices": 375
   },
   "notices": [
+    {
+      "id": "sme:3854",
+      "source_id": "sme",
+      "title": "集成电路学部关于2026-2027学年第二学期本科课程初任教师选聘结果的公示",
+      "url": "https://sme.xidian.edu.cn/html/tzgg/js/2026/1211/3854.html",
+      "date": "2026-12-11"
+    },
     {
       "id": "sme:3853",
       "source_id": "sme",
