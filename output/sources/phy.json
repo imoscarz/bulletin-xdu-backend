@@ -3,10 +3,17 @@
     "source_id": "phy",
     "name": "物理与光电工程学院",
     "url": "https://phy.xidian.edu.cn/tzgg.htm",
-    "last_scraped": "2026-12-11T09:01:13.216144Z",
-    "total_notices": 169
+    "last_scraped": "2026-12-12T05:33:22.990916Z",
+    "total_notices": 170
   },
   "notices": [
+    {
+      "id": "phy:12873",
+      "source_id": "phy",
+      "title": "科研协作项目公示信息20261211-2",
+      "url": "https://phy.xidian.edu.cn/info/1012/12873.htm",
+      "date": "2026-12-11"
+    },
     {
       "id": "phy:12863",
       "source_id": "phy",

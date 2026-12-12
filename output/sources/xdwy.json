@@ -3,10 +3,17 @@
     "source_id": "xdwy",
     "name": "网络与继续教育学院",
     "url": "https://xdwy.xidian.edu.cn/tzgg.htm",
-    "last_scraped": "2026-12-11T09:01:47.788831Z",
-    "total_notices": 128
+    "last_scraped": "2026-12-12T05:34:06.049190Z",
+    "total_notices": 129
   },
   "notices": [
+    {
+      "id": "xdwy:11894",
+      "source_id": "xdwy",
+      "title": "关于2027年春季学期第一次线下面授教学的通知",
+      "url": "https://xdwy.xidian.edu.cn/info/1194/11894.htm",
+      "date": "2026-12-11"
+    },
     {
       "id": "xdwy:11884",
       "source_id": "xdwy",
