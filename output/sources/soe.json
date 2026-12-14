@@ -3,10 +3,17 @@
     "source_id": "soe",
     "name": "光电工程学院",
     "url": "https://soe.xidian.edu.cn/xwtz/tzgg.htm",
-    "last_scraped": "2026-12-13T12:41:02.579313Z",
-    "total_notices": 119
+    "last_scraped": "2026-12-14T07:31:58.450708Z",
+    "total_notices": 120
   },
   "notices": [
+    {
+      "id": "soe:18675",
+      "source_id": "soe",
+      "title": "关于对2026年度本科优质教学奖光电工程学院初评结果进行公示的通知",
+      "url": "https://soe.xidian.edu.cn/info/1095/18675.htm",
+      "date": "2026-12-14"
+    },
     {
       "id": "soe:18665",
       "source_id": "soe",

@@ -1,8 +1,24 @@
 {
-  "generated_at": "2026-12-13T12:42:06.741689+00:00",
-  "total_notices": 4034,
+  "generated_at": "2026-12-14T07:33:11.657183+00:00",
+  "total_notices": 4036,
   "content_limit": 5000,
   "notices": [
+    {
+      "id": "soe:18675",
+      "source_id": "soe",
+      "title": "关于对2026年度本科优质教学奖光电工程学院初评结果进行公示的通知",
+      "url": "https://soe.xidian.edu.cn/info/1095/18675.htm",
+      "date": "2026-12-14",
+      "source_name": "光电工程学院"
+    },
+    {
+      "id": "eme:17356",
+      "source_id": "eme",
+      "title": "机电工程学院2026年校长奖学金推荐人公示",
+      "url": "https://eme.xidian.edu.cn/info/1012/17356.htm",
+      "date": "2026-12-14",
+      "source_name": "机电工程学院"
+    },
     {
       "id": "xdwy:11894",
       "source_id": "xdwy",

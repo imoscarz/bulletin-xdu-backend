@@ -3,10 +3,17 @@
     "source_id": "eme",
     "name": "机电工程学院",
     "url": "https://eme.xidian.edu.cn/tz.htm",
-    "last_scraped": "2026-12-13T12:41:28.728401Z",
-    "total_notices": 210
+    "last_scraped": "2026-12-14T07:32:23.527979Z",
+    "total_notices": 211
   },
   "notices": [
+    {
+      "id": "eme:17356",
+      "source_id": "eme",
+      "title": "机电工程学院2026年校长奖学金推荐人公示",
+      "url": "https://eme.xidian.edu.cn/info/1012/17356.htm",
+      "date": "2026-12-14"
+    },
     {
       "id": "eme:17346",
       "source_id": "eme",
