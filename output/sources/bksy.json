@@ -3,10 +3,24 @@
     "source_id": "bksy",
     "name": "本科生院",
     "url": "https://bksy.xidian.edu.cn/tzgg.htm",
-    "last_scraped": "2026-12-14T07:32:16.164435Z",
-    "total_notices": 504
+    "last_scraped": "2026-12-15T09:50:54.383154Z",
+    "total_notices": 506
   },
   "notices": [
+    {
+      "id": "bksy:37522",
+      "source_id": "bksy",
+      "title": "关于对2026年青春人物拟推荐学生名单进行公示的通知",
+      "url": "https://bksy.xidian.edu.cn/info/1003/37522.htm",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "bksy:37462",
+      "source_id": "bksy",
+      "title": "关于对2026年社会奖助学金拟推荐学生名单（第二批）...",
+      "url": "https://bksy.xidian.edu.cn/info/1003/37462.htm",
+      "date": "2026-12-14"
+    },
     {
       "id": "bksy:37432",
       "source_id": "bksy",

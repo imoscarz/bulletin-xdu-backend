@@ -3,10 +3,17 @@
     "source_id": "xdwy",
     "name": "网络与继续教育学院",
     "url": "https://xdwy.xidian.edu.cn/tzgg.htm",
-    "last_scraped": "2026-12-14T07:32:38.630510Z",
-    "total_notices": 129
+    "last_scraped": "2026-12-15T09:51:12.246820Z",
+    "total_notices": 130
   },
   "notices": [
+    {
+      "id": "xdwy:11924",
+      "source_id": "xdwy",
+      "title": "西安电子科技大学关于组织2026年校级终身教育规划教材建设资助项目申报工作的通知",
+      "url": "https://xdwy.xidian.edu.cn/info/1194/11924.htm",
+      "date": "2026-12-15"
+    },
     {
       "id": "xdwy:11894",
       "source_id": "xdwy",

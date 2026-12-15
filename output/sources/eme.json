@@ -3,10 +3,17 @@
     "source_id": "eme",
     "name": "机电工程学院",
     "url": "https://eme.xidian.edu.cn/tz.htm",
-    "last_scraped": "2026-12-14T07:32:23.527979Z",
-    "total_notices": 211
+    "last_scraped": "2026-12-15T09:51:00.734007Z",
+    "total_notices": 212
   },
   "notices": [
+    {
+      "id": "eme:17366",
+      "source_id": "eme",
+      "title": "科研协作项目公示信息",
+      "url": "https://eme.xidian.edu.cn/info/1012/17366.htm",
+      "date": "2026-12-15"
+    },
     {
       "id": "eme:17356",
       "source_id": "eme",

@@ -3,10 +3,24 @@
     "source_id": "xgc",
     "name": "学生工作处",
     "url": "https://xgc.xidian.edu.cn/tzgg1.htm",
-    "last_scraped": "2026-12-14T07:32:14.675060Z",
-    "total_notices": 147
+    "last_scraped": "2026-12-15T09:50:52.663704Z",
+    "total_notices": 149
   },
   "notices": [
+    {
+      "id": "xgc:14744",
+      "source_id": "xgc",
+      "title": "关于对2026年青春人物拟推荐学生名单进行公示的通知",
+      "url": "https://xgc.xidian.edu.cn/info/1033/14744.htm",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "xgc:14674",
+      "source_id": "xgc",
+      "title": "关于对2026年社会奖助学金拟推荐学生名单（第二批）进行公示的通知",
+      "url": "https://xgc.xidian.edu.cn/info/1033/14674.htm",
+      "date": "2026-12-14"
+    },
     {
       "id": "xgc:14654",
       "source_id": "xgc",

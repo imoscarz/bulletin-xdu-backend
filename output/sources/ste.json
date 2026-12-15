@@ -3,10 +3,38 @@
     "source_id": "ste",
     "name": "通信工程学院",
     "url": "https://ste.xidian.edu.cn/tzgg.htm",
-    "last_scraped": "2026-12-14T07:32:50.031217Z",
-    "total_notices": 208
+    "last_scraped": "2026-12-15T09:51:25.937086Z",
+    "total_notices": 212
   },
   "notices": [
+    {
+      "id": "ste:17046",
+      "source_id": "ste",
+      "title": "通信工程学院2026年研究生校长奖候选人推荐结果公示",
+      "url": "https://ste.xidian.edu.cn/info/1337/17046.htm",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "ste:17036",
+      "source_id": "ste",
+      "title": "科研协作项目公示信息",
+      "url": "https://ste.xidian.edu.cn/info/1338/17036.htm",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "ste:17026",
+      "source_id": "ste",
+      "title": "科研协作项目公示信息",
+      "url": "https://ste.xidian.edu.cn/info/1338/17026.htm",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "ste:17016",
+      "source_id": "ste",
+      "title": "科研协作项目公示信息",
+      "url": "https://ste.xidian.edu.cn/info/1338/17016.htm",
+      "date": "2026-12-14"
+    },
     {
       "id": "ste:16996",
       "source_id": "ste",

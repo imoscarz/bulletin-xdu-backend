@@ -3,10 +3,31 @@
     "source_id": "phy",
     "name": "物理与光电工程学院",
     "url": "https://phy.xidian.edu.cn/tzgg.htm",
-    "last_scraped": "2026-12-14T07:31:54.851925Z",
-    "total_notices": 170
+    "last_scraped": "2026-12-15T09:50:34.945684Z",
+    "total_notices": 173
   },
   "notices": [
+    {
+      "id": "phy:12913",
+      "source_id": "phy",
+      "title": "物理学院关于2026年返乡交通补贴专项困难补助拟资助名单公示",
+      "url": "https://phy.xidian.edu.cn/info/1012/12913.htm",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "phy:12903",
+      "source_id": "phy",
+      "title": "科研协作项目公示信息20261214-2",
+      "url": "https://phy.xidian.edu.cn/info/1012/12903.htm",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "phy:12893",
+      "source_id": "phy",
+      "title": "科研协作项目公示信息20261214-1",
+      "url": "https://phy.xidian.edu.cn/info/1012/12893.htm",
+      "date": "2026-12-14"
+    },
     {
       "id": "phy:12873",
       "source_id": "phy",
