@@ -1,8 +1,24 @@
 {
-  "generated_at": "2026-12-16T05:46:13.995022+00:00",
-  "total_notices": 4054,
+  "generated_at": "2026-12-16T16:55:29.656859+00:00",
+  "total_notices": 4058,
   "content_limit": 5000,
   "notices": [
+    {
+      "id": "soe:18695",
+      "source_id": "soe",
+      "title": "光电工程学院2025-2026学年研究生评优结果公示",
+      "url": "https://soe.xidian.edu.cn/info/1095/18695.htm",
+      "date": "2026-12-16",
+      "source_name": "光电工程学院"
+    },
+    {
+      "id": "sme:3858",
+      "source_id": "sme",
+      "title": "科研协作信息公示",
+      "url": "https://sme.xidian.edu.cn/html/tzgg/keyangongshi/2026/1216/3858.html",
+      "date": "2026-12-16",
+      "source_name": "集成电路学部"
+    },
     {
       "id": "sast:24517",
       "source_id": "sast",
@@ -12,12 +28,28 @@
       "source_name": "空间科学与技术学院"
     },
     {
+      "id": "phy:12953",
+      "source_id": "phy",
+      "title": "科研协作项目公示信息20261216-1",
+      "url": "https://phy.xidian.edu.cn/info/1012/12953.htm",
+      "date": "2026-12-16",
+      "source_name": "物理与光电工程学院"
+    },
+    {
       "id": "phy:12933",
       "source_id": "phy",
       "title": "物理学院关于2026年度本科优质教学奖评选结果的公示",
       "url": "https://phy.xidian.edu.cn/info/1012/12933.htm",
       "date": "2026-12-16",
       "source_name": "物理与光电工程学院"
+    },
+    {
+      "id": "eme:17386",
+      "source_id": "eme",
+      "title": "2026年度机电工程学院本科优质教学奖推荐名单公示",
+      "url": "https://eme.xidian.edu.cn/info/1012/17386.htm",
+      "date": "2026-12-16",
+      "source_name": "机电工程学院"
     },
     {
       "id": "xgc:14744",

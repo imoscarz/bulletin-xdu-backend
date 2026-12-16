@@ -3,10 +3,17 @@
     "source_id": "eme",
     "name": "机电工程学院",
     "url": "https://eme.xidian.edu.cn/tz.htm",
-    "last_scraped": "2026-12-16T05:45:38.609154Z",
-    "total_notices": 212
+    "last_scraped": "2026-12-16T16:55:01.098169Z",
+    "total_notices": 213
   },
   "notices": [
+    {
+      "id": "eme:17386",
+      "source_id": "eme",
+      "title": "2026年度机电工程学院本科优质教学奖推荐名单公示",
+      "url": "https://eme.xidian.edu.cn/info/1012/17386.htm",
+      "date": "2026-12-16"
+    },
     {
       "id": "eme:17366",
       "source_id": "eme",
