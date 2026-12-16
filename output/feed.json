@@ -1,8 +1,24 @@
 {
-  "generated_at": "2026-12-15T09:51:41.085546+00:00",
-  "total_notices": 4052,
+  "generated_at": "2026-12-16T05:46:13.995022+00:00",
+  "total_notices": 4054,
   "content_limit": 5000,
   "notices": [
+    {
+      "id": "sast:24517",
+      "source_id": "sast",
+      "title": "空间科学与技术学院2026年研究生校长奖推荐人员公示",
+      "url": "https://sast.xidian.edu.cn/info/1014/24517.htm",
+      "date": "2026-12-16",
+      "source_name": "空间科学与技术学院"
+    },
+    {
+      "id": "phy:12933",
+      "source_id": "phy",
+      "title": "物理学院关于2026年度本科优质教学奖评选结果的公示",
+      "url": "https://phy.xidian.edu.cn/info/1012/12933.htm",
+      "date": "2026-12-16",
+      "source_name": "物理与光电工程学院"
+    },
     {
       "id": "xgc:14744",
       "source_id": "xgc",

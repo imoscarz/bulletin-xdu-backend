@@ -3,10 +3,17 @@
     "source_id": "sast",
     "name": "空间科学与技术学院",
     "url": "https://sast.xidian.edu.cn/index/tzgg.htm",
-    "last_scraped": "2026-12-15T09:51:04.642365Z",
-    "total_notices": 149
+    "last_scraped": "2026-12-16T05:45:40.115804Z",
+    "total_notices": 150
   },
   "notices": [
+    {
+      "id": "sast:24517",
+      "source_id": "sast",
+      "title": "空间科学与技术学院2026年研究生校长奖推荐人员公示",
+      "url": "https://sast.xidian.edu.cn/info/1014/24517.htm",
+      "date": "2026-12-16"
+    },
     {
       "id": "sast:24407",
       "source_id": "sast",
