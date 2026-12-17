@@ -3,10 +3,17 @@
     "source_id": "xdwy",
     "name": "网络与继续教育学院",
     "url": "https://xdwy.xidian.edu.cn/tzgg.htm",
-    "last_scraped": "2026-12-17T05:18:47.461202Z",
-    "total_notices": 130
+    "last_scraped": "2026-12-17T12:42:22.413868Z",
+    "total_notices": 131
   },
   "notices": [
+    {
+      "id": "xdwy:11934",
+      "source_id": "xdwy",
+      "title": "关于2026年高等学历继续教育招生录取后续事项的通知",
+      "url": "https://xdwy.xidian.edu.cn/info/1194/11934.htm",
+      "date": "2026-12-17"
+    },
     {
       "id": "xdwy:11924",
       "source_id": "xdwy",

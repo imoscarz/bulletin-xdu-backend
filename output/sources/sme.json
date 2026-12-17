@@ -3,10 +3,31 @@
     "source_id": "sme",
     "name": "集成电路学部",
     "url": "https://sme.xidian.edu.cn/plus/list.php?tid=6",
-    "last_scraped": "2026-12-17T05:19:14.120730Z",
-    "total_notices": 379
+    "last_scraped": "2026-12-17T12:42:50.960177Z",
+    "total_notices": 382
   },
   "notices": [
+    {
+      "id": "sme:3862",
+      "source_id": "sme",
+      "title": "科研协作信息公示",
+      "url": "https://sme.xidian.edu.cn/html/tzgg/jx/2026/1217/3862.html",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "sme:3861",
+      "source_id": "sme",
+      "title": "集成电路学部关于2026年研究生“校长奖”推荐名额评审结果的公示",
+      "url": "https://sme.xidian.edu.cn/html/tzgg/jx/2026/1217/3861.html",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "sme:3860",
+      "source_id": "sme",
+      "title": "集成电路学部关于2026年度本科优质教学奖拟推荐结果的公示",
+      "url": "https://sme.xidian.edu.cn/html/tzgg/js/2026/1217/3860.html",
+      "date": "2026-12-17"
+    },
     {
       "id": "sme:3858",
       "source_id": "sme",

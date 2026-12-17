@@ -3,10 +3,17 @@
     "source_id": "rwxy",
     "name": "人文学院",
     "url": "https://rwxy.xidian.edu.cn/index/tzgg.htm",
-    "last_scraped": "2026-12-17T05:18:41.947059Z",
-    "total_notices": 81
+    "last_scraped": "2026-12-17T12:42:15.226320Z",
+    "total_notices": 82
   },
   "notices": [
+    {
+      "id": "rwxy:18474",
+      "source_id": "rwxy",
+      "title": "人文学院2026年度本科优质教学奖评审公示",
+      "url": "https://rwxy.xidian.edu.cn/info/1023/18474.htm",
+      "date": "2026-12-17"
+    },
     {
       "id": "rwxy:18384",
       "source_id": "rwxy",

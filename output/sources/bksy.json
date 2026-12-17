@@ -3,10 +3,24 @@
     "source_id": "bksy",
     "name": "本科生院",
     "url": "https://bksy.xidian.edu.cn/tzgg.htm",
-    "last_scraped": "2026-12-17T05:18:26.684929Z",
-    "total_notices": 506
+    "last_scraped": "2026-12-17T12:42:04.219349Z",
+    "total_notices": 508
   },
   "notices": [
+    {
+      "id": "bksy:37542",
+      "source_id": "bksy",
+      "title": "2026年陕西省教师教育改革与教师发展研究项目拟推荐...",
+      "url": "https://bksy.xidian.edu.cn/info/1003/37542.htm",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "bksy:37532",
+      "source_id": "bksy",
+      "title": "关于中国国际大学生创新大赛（2026）全国总决赛参赛...",
+      "url": "https://bksy.xidian.edu.cn/info/1003/37532.htm",
+      "date": "2026-12-17"
+    },
     {
       "id": "bksy:37522",
       "source_id": "bksy",

@@ -3,10 +3,17 @@
     "source_id": "jsfz",
     "name": "教师发展中心",
     "url": "https://jsfz.xidian.edu.cn/tzgg.htm",
-    "last_scraped": "2026-12-17T05:18:55.589358Z",
-    "total_notices": 145
+    "last_scraped": "2026-12-17T12:42:34.210999Z",
+    "total_notices": 146
   },
   "notices": [
+    {
+      "id": "jsfz:12782",
+      "source_id": "jsfz",
+      "title": "2026年陕西省教师教育改革与教师发展研究项目拟推荐项目公示",
+      "url": "https://jsfz.xidian.edu.cn/info/1022/12782.htm",
+      "date": "2026-12-17"
+    },
     {
       "id": "jsfz:12772",
       "source_id": "jsfz",
