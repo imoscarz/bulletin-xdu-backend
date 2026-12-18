@@ -3,10 +3,17 @@
     "source_id": "jgrsrc",
     "name": "人才招聘",
     "url": "https://jgrsrc.xidian.edu.cn/index/tzgg.htm",
-    "last_scraped": "2026-12-17T21:54:52.247191Z",
-    "total_notices": 112
+    "last_scraped": "2026-12-18T04:45:10.976114Z",
+    "total_notices": 113
   },
   "notices": [
+    {
+      "id": "jgrsrc:19058",
+      "source_id": "jgrsrc",
+      "title": "西安电子科技大学关于开展2026年非教师准聘人员申请转入事业编制工作的通知",
+      "url": "https://jgrsrc.xidian.edu.cn/info/1067/19058.htm",
+      "date": "2026-12-18"
+    },
     {
       "id": "jgrsrc:19018",
       "source_id": "jgrsrc",

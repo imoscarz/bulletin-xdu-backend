@@ -1,8 +1,48 @@
 {
-  "generated_at": "2026-12-17T21:55:24.185058+00:00",
-  "total_notices": 4066,
+  "generated_at": "2026-12-18T04:45:51.770087+00:00",
+  "total_notices": 4073,
   "content_limit": 5000,
   "notices": [
+    {
+      "id": "xgc:14764",
+      "source_id": "xgc",
+      "title": "关于对2026年返乡交通补贴专项困难补助拟资助学生名单进行公示的通知",
+      "url": "https://xgc.xidian.edu.cn/info/1033/14764.htm",
+      "date": "2026-12-18",
+      "source_name": "学生工作处"
+    },
+    {
+      "id": "ste:17086",
+      "source_id": "ste",
+      "title": "科研协作项目公示信息",
+      "url": "https://ste.xidian.edu.cn/info/1338/17086.htm",
+      "date": "2026-12-18",
+      "source_name": "通信工程学院"
+    },
+    {
+      "id": "ste:17056",
+      "source_id": "ste",
+      "title": "通信工程学院关于评选2026年度本科优质教学奖推荐公示",
+      "url": "https://ste.xidian.edu.cn/info/1336/17056.htm",
+      "date": "2026-12-18",
+      "source_name": "通信工程学院"
+    },
+    {
+      "id": "jgrsrc:19058",
+      "source_id": "jgrsrc",
+      "title": "西安电子科技大学关于开展2026年非教师准聘人员申请转入事业编制工作的通知",
+      "url": "https://jgrsrc.xidian.edu.cn/info/1067/19058.htm",
+      "date": "2026-12-18",
+      "source_name": "人才招聘"
+    },
+    {
+      "id": "bksy:37572",
+      "source_id": "bksy",
+      "title": "关于对2026年返乡交通补贴专项困难补助拟资助学生名...",
+      "url": "https://bksy.xidian.edu.cn/info/1003/37572.htm",
+      "date": "2026-12-18",
+      "source_name": "本科生院"
+    },
     {
       "id": "xdwy:11934",
       "source_id": "xdwy",
@@ -10,6 +50,22 @@
       "url": "https://xdwy.xidian.edu.cn/info/1194/11934.htm",
       "date": "2026-12-17",
       "source_name": "网络与继续教育学院"
+    },
+    {
+      "id": "ste:17076",
+      "source_id": "ste",
+      "title": "科研协作项目公示信息",
+      "url": "https://ste.xidian.edu.cn/info/1338/17076.htm",
+      "date": "2026-12-17",
+      "source_name": "通信工程学院"
+    },
+    {
+      "id": "ste:17066",
+      "source_id": "ste",
+      "title": "科研协作项目公示信息",
+      "url": "https://ste.xidian.edu.cn/info/1338/17066.htm",
+      "date": "2026-12-17",
+      "source_name": "通信工程学院"
     },
     {
       "id": "sme:3862",
