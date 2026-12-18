@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T04:45:51.770087+00:00",
-  "total_notices": 4073,
+  "generated_at": "2026-12-18T12:19:40.665450+00:00",
+  "total_notices": 4078,
   "content_limit": 5000,
   "notices": [
     {
@@ -28,12 +28,52 @@
       "source_name": "通信工程学院"
     },
     {
+      "id": "phy:12983",
+      "source_id": "phy",
+      "title": "物理学院关于2026年“吃空饷”问题自查自纠情况公示的通知",
+      "url": "https://phy.xidian.edu.cn/info/1012/12983.htm",
+      "date": "2026-12-18",
+      "source_name": "物理与光电工程学院"
+    },
+    {
+      "id": "phy:12973",
+      "source_id": "phy",
+      "title": "科研协作项目公示信息20261218-1",
+      "url": "https://phy.xidian.edu.cn/info/1012/12973.htm",
+      "date": "2026-12-18",
+      "source_name": "物理与光电工程学院"
+    },
+    {
+      "id": "jwc:24273",
+      "source_id": "jwc",
+      "title": "关于做好2027届毕业生图像信息采集工作的通知",
+      "url": "https://jwc.xidian.edu.cn/info/1012/24273.htm",
+      "date": "2026-12-18",
+      "source_name": "教务处"
+    },
+    {
       "id": "jgrsrc:19058",
       "source_id": "jgrsrc",
       "title": "西安电子科技大学关于开展2026年非教师准聘人员申请转入事业编制工作的通知",
       "url": "https://jgrsrc.xidian.edu.cn/info/1067/19058.htm",
       "date": "2026-12-18",
       "source_name": "人才招聘"
+    },
+    {
+      "id": "hqbzb:8896",
+      "source_id": "hqbzb",
+      "title": "后勤在岗人员公示",
+      "url": "https://hqbzb.xidian.edu.cn/info/1029/8896.htm",
+      "date": "2026-12-18",
+      "source_name": "后勤保障部"
+    },
+    {
+      "id": "bksy:37592",
+      "source_id": "bksy",
+      "title": "关于做好2027届毕业生图像信息采集工作的通知",
+      "url": "https://bksy.xidian.edu.cn/info/1003/37592.htm",
+      "date": "2026-12-18",
+      "source_name": "本科生院"
     },
     {
       "id": "bksy:37572",

@@ -3,10 +3,17 @@
     "source_id": "jwc",
     "name": "教务处",
     "url": "https://jwc.xidian.edu.cn/tzgg.htm",
-    "last_scraped": "2026-12-18T04:44:42.502588Z",
-    "total_notices": 132
+    "last_scraped": "2026-12-18T12:18:08.306933Z",
+    "total_notices": 133
   },
   "notices": [
+    {
+      "id": "jwc:24273",
+      "source_id": "jwc",
+      "title": "关于做好2027届毕业生图像信息采集工作的通知",
+      "url": "https://jwc.xidian.edu.cn/info/1012/24273.htm",
+      "date": "2026-12-18"
+    },
     {
       "id": "jwc:24243",
       "source_id": "jwc",
