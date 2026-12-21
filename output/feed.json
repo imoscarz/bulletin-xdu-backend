@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T04:53:00.260421+00:00",
-  "total_notices": 4080,
+  "generated_at": "2026-12-21T14:43:19.570137+00:00",
+  "total_notices": 4082,
   "content_limit": 5000,
   "notices": [
     {
@@ -10,6 +10,22 @@
       "url": "https://soe.xidian.edu.cn/info/1095/18705.htm",
       "date": "2026-12-21",
       "source_name": "光电工程学院"
+    },
+    {
+      "id": "sme:3863",
+      "source_id": "sme",
+      "title": "科研协作信息公示",
+      "url": "https://sme.xidian.edu.cn/html/tzgg/keyangongshi/2026/1221/3863.html",
+      "date": "2026-12-21",
+      "source_name": "集成电路学部"
+    },
+    {
+      "id": "eme:17406",
+      "source_id": "eme",
+      "title": "2026年机电工程学院“吃空饷”问题集中治理和自查自纠结果公示",
+      "url": "https://eme.xidian.edu.cn/info/1012/17406.htm",
+      "date": "2026-12-21",
+      "source_name": "机电工程学院"
     },
     {
       "id": "cs:26924",
