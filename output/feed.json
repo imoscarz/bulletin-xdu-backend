@@ -1,8 +1,24 @@
 {
-  "generated_at": "2026-12-20T21:19:18.882386+00:00",
-  "total_notices": 4078,
+  "generated_at": "2026-12-21T04:53:00.260421+00:00",
+  "total_notices": 4080,
   "content_limit": 5000,
   "notices": [
+    {
+      "id": "soe:18705",
+      "source_id": "soe",
+      "title": "光电工程学院关于2026年“吃空饷”问题自查自纠情况公示的通知",
+      "url": "https://soe.xidian.edu.cn/info/1095/18705.htm",
+      "date": "2026-12-21",
+      "source_name": "光电工程学院"
+    },
+    {
+      "id": "cs:26924",
+      "source_id": "cs",
+      "title": "计算机科学与技术学院关于2026年度本科优质教学奖推荐结果的公示",
+      "url": "https://cs.xidian.edu.cn/info/1003/26924.htm",
+      "date": "2026-12-21",
+      "source_name": "计算机科学与技术学院"
+    },
     {
       "id": "xgc:14764",
       "source_id": "xgc",

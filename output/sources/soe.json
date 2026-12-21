@@ -3,10 +3,17 @@
     "source_id": "soe",
     "name": "光电工程学院",
     "url": "https://soe.xidian.edu.cn/xwtz/tzgg.htm",
-    "last_scraped": "2026-12-20T21:18:38.188014Z",
-    "total_notices": 121
+    "last_scraped": "2026-12-21T04:52:16.988048Z",
+    "total_notices": 122
   },
   "notices": [
+    {
+      "id": "soe:18705",
+      "source_id": "soe",
+      "title": "光电工程学院关于2026年“吃空饷”问题自查自纠情况公示的通知",
+      "url": "https://soe.xidian.edu.cn/info/1095/18705.htm",
+      "date": "2026-12-21"
+    },
     {
       "id": "soe:18695",
       "source_id": "soe",
