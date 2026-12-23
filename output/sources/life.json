@@ -3,10 +3,17 @@
     "source_id": "life",
     "name": "生命科学技术学院",
     "url": "https://life.xidian.edu.cn/tzgg.htm",
-    "last_scraped": "2026-12-22T22:51:48.097721Z",
-    "total_notices": 108
+    "last_scraped": "2026-12-23T05:30:02.702984Z",
+    "total_notices": 109
   },
   "notices": [
+    {
+      "id": "life:17791",
+      "source_id": "life",
+      "title": "生命科学技术学院2026年度本科优质教学奖推荐名单公示",
+      "url": "https://life.xidian.edu.cn/info/1048/17791.htm",
+      "date": "2026-12-23"
+    },
     {
       "id": "life:17741",
       "source_id": "life",

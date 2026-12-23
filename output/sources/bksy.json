@@ -3,10 +3,24 @@
     "source_id": "bksy",
     "name": "本科生院",
     "url": "https://bksy.xidian.edu.cn/tzgg.htm",
-    "last_scraped": "2026-12-22T22:51:53.490536Z",
-    "total_notices": 511
+    "last_scraped": "2026-12-23T05:30:10.027128Z",
+    "total_notices": 513
   },
   "notices": [
+    {
+      "id": "bksy:37642",
+      "source_id": "bksy",
+      "title": "关于选聘第九批“学生资助宣传大使”的通知",
+      "url": "https://bksy.xidian.edu.cn/info/1003/37642.htm",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "bksy:37622",
+      "source_id": "bksy",
+      "title": "2027年全国大学生英语竞赛报名缴费通知",
+      "url": "https://bksy.xidian.edu.cn/info/1003/37622.htm",
+      "date": "2026-12-23"
+    },
     {
       "id": "bksy:37602",
       "source_id": "bksy",

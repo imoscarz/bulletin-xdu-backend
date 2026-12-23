@@ -3,10 +3,17 @@
     "source_id": "jgrsrc",
     "name": "人才招聘",
     "url": "https://jgrsrc.xidian.edu.cn/index/tzgg.htm",
-    "last_scraped": "2026-12-22T22:51:56.336622Z",
-    "total_notices": 113
+    "last_scraped": "2026-12-23T05:30:14.748811Z",
+    "total_notices": 114
   },
   "notices": [
+    {
+      "id": "jgrsrc:19108",
+      "source_id": "jgrsrc",
+      "title": "西安电子科技大学关于开展2026年度教职工考核工作的通知",
+      "url": "https://jgrsrc.xidian.edu.cn/info/1067/19108.htm",
+      "date": "2026-12-23"
+    },
     {
       "id": "jgrsrc:19058",
       "source_id": "jgrsrc",

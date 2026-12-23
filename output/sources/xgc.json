@@ -3,10 +3,17 @@
     "source_id": "xgc",
     "name": "学生工作处",
     "url": "https://xgc.xidian.edu.cn/tzgg1.htm",
-    "last_scraped": "2026-12-22T22:51:52.168855Z",
-    "total_notices": 151
+    "last_scraped": "2026-12-23T05:30:08.485844Z",
+    "total_notices": 152
   },
   "notices": [
+    {
+      "id": "xgc:14784",
+      "source_id": "xgc",
+      "title": "关于选聘第九批“学生资助宣传大使”的通知",
+      "url": "https://xgc.xidian.edu.cn/info/1033/14784.htm",
+      "date": "2026-12-23"
+    },
     {
       "id": "xgc:14774",
       "source_id": "xgc",
