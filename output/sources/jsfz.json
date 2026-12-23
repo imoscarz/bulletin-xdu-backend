@@ -3,10 +3,17 @@
     "source_id": "jsfz",
     "name": "教师发展中心",
     "url": "https://jsfz.xidian.edu.cn/tzgg.htm",
-    "last_scraped": "2026-12-23T05:30:40.984447Z",
-    "total_notices": 146
+    "last_scraped": "2026-12-23T13:26:45.970647Z",
+    "total_notices": 147
   },
   "notices": [
+    {
+      "id": "jsfz:12792",
+      "source_id": "jsfz",
+      "title": "关于遴选2026~2027学年第二学期西安电子科技大学优质示范课观摩班暨教育部教师司中西部高校青年教师融合式教学进修项目的通知",
+      "url": "https://jsfz.xidian.edu.cn/info/1022/12792.htm",
+      "date": "2026-12-23"
+    },
     {
       "id": "jsfz:12782",
       "source_id": "jsfz",

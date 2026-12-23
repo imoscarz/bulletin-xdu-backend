@@ -3,10 +3,24 @@
     "source_id": "ste",
     "name": "通信工程学院",
     "url": "https://ste.xidian.edu.cn/tzgg.htm",
-    "last_scraped": "2026-12-23T05:30:42.446515Z",
-    "total_notices": 216
+    "last_scraped": "2026-12-23T13:26:47.338756Z",
+    "total_notices": 218
   },
   "notices": [
+    {
+      "id": "ste:17136",
+      "source_id": "ste",
+      "title": "科研协作项目公示信息",
+      "url": "https://ste.xidian.edu.cn/info/1338/17136.htm",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "ste:17126",
+      "source_id": "ste",
+      "title": "科研协作项目公示信息",
+      "url": "https://ste.xidian.edu.cn/info/1338/17126.htm",
+      "date": "2026-12-23"
+    },
     {
       "id": "ste:17086",
       "source_id": "ste",

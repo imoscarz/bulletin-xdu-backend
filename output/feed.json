@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T05:30:58.259818+00:00",
-  "total_notices": 4089,
+  "generated_at": "2026-12-23T13:27:12.380603+00:00",
+  "total_notices": 4099,
   "content_limit": 5000,
   "notices": [
     {
@@ -12,6 +12,54 @@
       "source_name": "学生工作处"
     },
     {
+      "id": "ste:17136",
+      "source_id": "ste",
+      "title": "科研协作项目公示信息",
+      "url": "https://ste.xidian.edu.cn/info/1338/17136.htm",
+      "date": "2026-12-23",
+      "source_name": "通信工程学院"
+    },
+    {
+      "id": "ste:17126",
+      "source_id": "ste",
+      "title": "科研协作项目公示信息",
+      "url": "https://ste.xidian.edu.cn/info/1338/17126.htm",
+      "date": "2026-12-23",
+      "source_name": "通信工程学院"
+    },
+    {
+      "id": "sme:3865",
+      "source_id": "sme",
+      "title": "科研协作信息公示",
+      "url": "https://sme.xidian.edu.cn/html/tzgg/keyangongshi/2026/1223/3865.html",
+      "date": "2026-12-23",
+      "source_name": "集成电路学部"
+    },
+    {
+      "id": "sme:3864",
+      "source_id": "sme",
+      "title": "科研协作信息公示",
+      "url": "https://sme.xidian.edu.cn/html/tzgg/keyangongshi/2026/1223/3864.html",
+      "date": "2026-12-23",
+      "source_name": "集成电路学部"
+    },
+    {
+      "id": "sast:24707",
+      "source_id": "sast",
+      "title": "科研协作项目公示信息",
+      "url": "https://sast.xidian.edu.cn/info/1014/24707.htm",
+      "date": "2026-12-23",
+      "source_name": "空间科学与技术学院"
+    },
+    {
+      "id": "sast:24697",
+      "source_id": "sast",
+      "title": "科研协作项目公示信息",
+      "url": "https://sast.xidian.edu.cn/info/1014/24697.htm",
+      "date": "2026-12-23",
+      "source_name": "空间科学与技术学院"
+    },
+    {
       "id": "life:17791",
       "source_id": "life",
       "title": "生命科学技术学院2026年度本科优质教学奖推荐名单公示",
@@ -20,12 +68,44 @@
       "source_name": "生命科学技术学院"
     },
     {
+      "id": "jsfz:12792",
+      "source_id": "jsfz",
+      "title": "关于遴选2026~2027学年第二学期西安电子科技大学优质示范课观摩班暨教育部教师司中西部高校青年教师融合式教学进修项目的通知",
+      "url": "https://jsfz.xidian.edu.cn/info/1022/12792.htm",
+      "date": "2026-12-23",
+      "source_name": "教师发展中心"
+    },
+    {
+      "id": "jgrsrc:19118",
+      "source_id": "jgrsrc",
+      "title": "关于2027年国家公派出国留学外语培训春季班报名的通知",
+      "url": "https://jgrsrc.xidian.edu.cn/info/1067/19118.htm",
+      "date": "2026-12-23",
+      "source_name": "人才招聘"
+    },
+    {
       "id": "jgrsrc:19108",
       "source_id": "jgrsrc",
       "title": "西安电子科技大学关于开展2026年度教职工考核工作的通知",
       "url": "https://jgrsrc.xidian.edu.cn/info/1067/19108.htm",
       "date": "2026-12-23",
       "source_name": "人才招聘"
+    },
+    {
+      "id": "gr:21954",
+      "source_id": "gr",
+      "title": "关于开展2025年度研究生核心课程项目结题验收及2026年度研究生核心课程项目中期进...",
+      "url": "https://gr.xidian.edu.cn/info/1073/21954.htm",
+      "date": "2026-12-23",
+      "source_name": "研究生院"
+    },
+    {
+      "id": "bksy:37652",
+      "source_id": "bksy",
+      "title": "关于遴选2026~2027学年第二学期西安电子科技大学优质...",
+      "url": "https://bksy.xidian.edu.cn/info/1003/37652.htm",
+      "date": "2026-12-23",
+      "source_name": "本科生院"
     },
     {
       "id": "bksy:37642",

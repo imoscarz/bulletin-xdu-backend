@@ -3,10 +3,17 @@
     "source_id": "jgrsrc",
     "name": "人才招聘",
     "url": "https://jgrsrc.xidian.edu.cn/index/tzgg.htm",
-    "last_scraped": "2026-12-23T05:30:14.748811Z",
-    "total_notices": 114
+    "last_scraped": "2026-12-23T13:26:21.034530Z",
+    "total_notices": 115
   },
   "notices": [
+    {
+      "id": "jgrsrc:19118",
+      "source_id": "jgrsrc",
+      "title": "关于2027年国家公派出国留学外语培训春季班报名的通知",
+      "url": "https://jgrsrc.xidian.edu.cn/info/1067/19118.htm",
+      "date": "2026-12-23"
+    },
     {
       "id": "jgrsrc:19108",
       "source_id": "jgrsrc",

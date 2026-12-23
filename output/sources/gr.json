@@ -3,10 +3,17 @@
     "source_id": "gr",
     "name": "研究生院",
     "url": "https://gr.xidian.edu.cn/tzgg1.htm",
-    "last_scraped": "2026-12-23T05:30:13.162342Z",
-    "total_notices": 137
+    "last_scraped": "2026-12-23T13:26:16.451681Z",
+    "total_notices": 138
   },
   "notices": [
+    {
+      "id": "gr:21954",
+      "source_id": "gr",
+      "title": "关于开展2025年度研究生核心课程项目结题验收及2026年度研究生核心课程项目中期进...",
+      "url": "https://gr.xidian.edu.cn/info/1073/21954.htm",
+      "date": "2026-12-23"
+    },
     {
       "id": "gr:21514",
       "source_id": "gr",
