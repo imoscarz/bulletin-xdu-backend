@@ -3,10 +3,17 @@
     "source_id": "xgc",
     "name": "学生工作处",
     "url": "https://xgc.xidian.edu.cn/tzgg1.htm",
-    "last_scraped": "2026-12-23T22:43:09.951023Z",
-    "total_notices": 152
+    "last_scraped": "2026-12-24T05:33:52.774329Z",
+    "total_notices": 153
   },
   "notices": [
+    {
+      "id": "xgc:14794",
+      "source_id": "xgc",
+      "title": "关于2025～2026学年辅导员考核结果的公示",
+      "url": "https://xgc.xidian.edu.cn/info/1033/14794.htm",
+      "date": "2026-12-24"
+    },
     {
       "id": "xgc:14784",
       "source_id": "xgc",

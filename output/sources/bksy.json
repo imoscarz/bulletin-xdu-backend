@@ -3,10 +3,17 @@
     "source_id": "bksy",
     "name": "本科生院",
     "url": "https://bksy.xidian.edu.cn/tzgg.htm",
-    "last_scraped": "2026-12-23T22:43:11.391722Z",
-    "total_notices": 514
+    "last_scraped": "2026-12-24T05:33:54.128206Z",
+    "total_notices": 515
   },
   "notices": [
+    {
+      "id": "bksy:37662",
+      "source_id": "bksy",
+      "title": "关于2025～2026学年辅导员考核结果的公示",
+      "url": "https://bksy.xidian.edu.cn/info/1003/37662.htm",
+      "date": "2026-12-24"
+    },
     {
       "id": "bksy:37652",
       "source_id": "bksy",
