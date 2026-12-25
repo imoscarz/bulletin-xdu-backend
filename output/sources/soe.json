@@ -3,10 +3,24 @@
     "source_id": "soe",
     "name": "光电工程学院",
     "url": "https://soe.xidian.edu.cn/xwtz/tzgg.htm",
-    "last_scraped": "2026-12-25T05:20:12.649163Z",
-    "total_notices": 122
+    "last_scraped": "2026-12-25T13:23:43.742984Z",
+    "total_notices": 124
   },
   "notices": [
+    {
+      "id": "soe:18745",
+      "source_id": "soe",
+      "title": "科研协作项目公示-20261225-2",
+      "url": "https://soe.xidian.edu.cn/info/1095/18745.htm",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "soe:18735",
+      "source_id": "soe",
+      "title": "科研协作项目公示-20261225-1",
+      "url": "https://soe.xidian.edu.cn/info/1095/18735.htm",
+      "date": "2026-12-25"
+    },
     {
       "id": "soe:18705",
       "source_id": "soe",

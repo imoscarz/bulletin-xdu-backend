@@ -3,10 +3,17 @@
     "source_id": "jwc",
     "name": "教务处",
     "url": "https://jwc.xidian.edu.cn/tzgg.htm",
-    "last_scraped": "2026-12-25T05:20:03.899091Z",
-    "total_notices": 133
+    "last_scraped": "2026-12-25T13:23:26.117990Z",
+    "total_notices": 134
   },
   "notices": [
+    {
+      "id": "jwc:24323",
+      "source_id": "jwc",
+      "title": "关于2026级本科生大类专业分流有关工作安排的通知",
+      "url": "https://jwc.xidian.edu.cn/info/1012/24323.htm",
+      "date": "2026-12-25"
+    },
     {
       "id": "jwc:24273",
       "source_id": "jwc",

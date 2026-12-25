@@ -3,10 +3,17 @@
     "source_id": "phy",
     "name": "物理与光电工程学院",
     "url": "https://phy.xidian.edu.cn/tzgg.htm",
-    "last_scraped": "2026-12-25T05:20:10.288274Z",
-    "total_notices": 177
+    "last_scraped": "2026-12-25T13:23:40.100255Z",
+    "total_notices": 178
   },
   "notices": [
+    {
+      "id": "phy:13063",
+      "source_id": "phy",
+      "title": "物理学院关于2026年非教师准聘人员中期考核结果公示的通知",
+      "url": "https://phy.xidian.edu.cn/info/1012/13063.htm",
+      "date": "2026-12-25"
+    },
     {
       "id": "phy:12983",
       "source_id": "phy",

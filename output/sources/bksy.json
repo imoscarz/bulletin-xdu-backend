@@ -3,10 +3,17 @@
     "source_id": "bksy",
     "name": "本科生院",
     "url": "https://bksy.xidian.edu.cn/tzgg.htm",
-    "last_scraped": "2026-12-25T05:20:25.437025Z",
-    "total_notices": 515
+    "last_scraped": "2026-12-25T13:23:57.332735Z",
+    "total_notices": 516
   },
   "notices": [
+    {
+      "id": "bksy:37692",
+      "source_id": "bksy",
+      "title": "关于2026级本科生大类专业分流有关工作安排的通知",
+      "url": "https://bksy.xidian.edu.cn/info/1003/37692.htm",
+      "date": "2026-12-25"
+    },
     {
       "id": "bksy:37662",
       "source_id": "bksy",
