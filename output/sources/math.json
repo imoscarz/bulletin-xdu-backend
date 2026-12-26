@@ -3,10 +3,17 @@
     "source_id": "math",
     "name": "数学与统计学院",
     "url": "https://math.xidian.edu.cn/xwgg/tzgg.htm",
-    "last_scraped": "2026-12-26T05:17:13.417089Z",
-    "total_notices": 77
+    "last_scraped": "2026-12-26T12:42:10.725962Z",
+    "total_notices": 78
   },
   "notices": [
+    {
+      "id": "math:24372",
+      "source_id": "math",
+      "title": "​西安电子科技大学数学与统计学院2027年第一批博士研究生招生复试与录取工作安排",
+      "url": "https://math.xidian.edu.cn/info/1020/24372.htm",
+      "date": "2026-12-26"
+    },
     {
       "id": "math:24272",
       "source_id": "math",
