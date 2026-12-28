@@ -3,10 +3,17 @@
     "source_id": "xdwy",
     "name": "网络与继续教育学院",
     "url": "https://xdwy.xidian.edu.cn/tzgg.htm",
-    "last_scraped": "2026-12-27T21:59:53.186708Z",
-    "total_notices": 131
+    "last_scraped": "2026-12-28T05:37:32.678641Z",
+    "total_notices": 132
   },
   "notices": [
+    {
+      "id": "xdwy:11954",
+      "source_id": "xdwy",
+      "title": "2027年上半年全国计算机等级考试西安电子科技大学考点报名通知",
+      "url": "https://xdwy.xidian.edu.cn/info/1194/11954.htm",
+      "date": "2026-12-28"
+    },
     {
       "id": "xdwy:11934",
       "source_id": "xdwy",
