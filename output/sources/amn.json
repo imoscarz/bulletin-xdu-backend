@@ -3,10 +3,17 @@
     "source_id": "amn",
     "name": "先进材料与纳米科技学院",
     "url": "https://amn.xidian.edu.cn/tzgg.htm",
-    "last_scraped": "2026-12-30T05:42:21.865096Z",
-    "total_notices": 103
+    "last_scraped": "2026-12-30T13:54:57.994155Z",
+    "total_notices": 104
   },
   "notices": [
+    {
+      "id": "amn:20482",
+      "source_id": "amn",
+      "title": "先进材料与纳米科技学院2027年元旦假期值班表",
+      "url": "https://amn.xidian.edu.cn/info/1013/20482.htm",
+      "date": "2026-12-30"
+    },
     {
       "id": "amn:20242",
       "source_id": "amn",

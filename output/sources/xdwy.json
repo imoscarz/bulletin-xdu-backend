@@ -3,10 +3,17 @@
     "source_id": "xdwy",
     "name": "网络与继续教育学院",
     "url": "https://xdwy.xidian.edu.cn/tzgg.htm",
-    "last_scraped": "2026-12-30T05:42:45.427740Z",
-    "total_notices": 132
+    "last_scraped": "2026-12-30T13:55:24.591885Z",
+    "total_notices": 133
   },
   "notices": [
+    {
+      "id": "xdwy:11964",
+      "source_id": "xdwy",
+      "title": "关于2026年秋季同等学力申硕人员期末考试的通知",
+      "url": "https://xdwy.xidian.edu.cn/info/1194/11964.htm",
+      "date": "2026-12-30"
+    },
     {
       "id": "xdwy:11954",
       "source_id": "xdwy",

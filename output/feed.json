@@ -1,8 +1,32 @@
 {
-  "generated_at": "2026-12-30T05:43:08.884779+00:00",
-  "total_notices": 4118,
+  "generated_at": "2026-12-30T13:55:53.475028+00:00",
+  "total_notices": 4122,
   "content_limit": 5000,
   "notices": [
+    {
+      "id": "xdwy:11964",
+      "source_id": "xdwy",
+      "title": "关于2026年秋季同等学力申硕人员期末考试的通知",
+      "url": "https://xdwy.xidian.edu.cn/info/1194/11964.htm",
+      "date": "2026-12-30",
+      "source_name": "网络与继续教育学院"
+    },
+    {
+      "id": "ste:17176",
+      "source_id": "ste",
+      "title": "通信工程学院关于2026年度本科教育教学改革项目立项结果的公示",
+      "url": "https://ste.xidian.edu.cn/info/1336/17176.htm",
+      "date": "2026-12-30",
+      "source_name": "通信工程学院"
+    },
+    {
+      "id": "sme:3869",
+      "source_id": "sme",
+      "title": "集成电路学部2027年元旦假期值班安排",
+      "url": "https://sme.xidian.edu.cn/html/tzgg/2026/1230/3869.html",
+      "date": "2026-12-30",
+      "source_name": "集成电路学部"
+    },
     {
       "id": "gr:22274",
       "source_id": "gr",
@@ -10,6 +34,14 @@
       "url": "https://gr.xidian.edu.cn/info/1073/22274.htm",
       "date": "2026-12-30",
       "source_name": "研究生院"
+    },
+    {
+      "id": "amn:20482",
+      "source_id": "amn",
+      "title": "先进材料与纳米科技学院2027年元旦假期值班表",
+      "url": "https://amn.xidian.edu.cn/info/1013/20482.htm",
+      "date": "2026-12-30",
+      "source_name": "先进材料与纳米科技学院"
     },
     {
       "id": "gr:22254",
