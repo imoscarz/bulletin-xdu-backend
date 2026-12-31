@@ -3,10 +3,17 @@
     "source_id": "sast",
     "name": "空间科学与技术学院",
     "url": "https://sast.xidian.edu.cn/index/tzgg.htm",
-    "last_scraped": "2026-12-31T05:44:16.783247Z",
-    "total_notices": 153
+    "last_scraped": "2026-12-31T14:09:08.303140Z",
+    "total_notices": 154
   },
   "notices": [
+    {
+      "id": "sast:24717",
+      "source_id": "sast",
+      "title": "2027年空间院元旦值班安排",
+      "url": "https://sast.xidian.edu.cn/info/1014/24717.htm",
+      "date": "2026-12-31"
+    },
     {
       "id": "sast:24727",
       "source_id": "sast",

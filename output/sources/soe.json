@@ -3,10 +3,24 @@
     "source_id": "soe",
     "name": "光电工程学院",
     "url": "https://soe.xidian.edu.cn/xwtz/tzgg.htm",
-    "last_scraped": "2026-12-31T05:43:52.960773Z",
-    "total_notices": 124
+    "last_scraped": "2026-12-31T14:08:30.336853Z",
+    "total_notices": 126
   },
   "notices": [
+    {
+      "id": "soe:18805",
+      "source_id": "soe",
+      "title": "科研协作项目公示-20261231-1",
+      "url": "https://soe.xidian.edu.cn/info/1095/18805.htm",
+      "date": "2026-12-31"
+    },
+    {
+      "id": "soe:18785",
+      "source_id": "soe",
+      "title": "光电工程学院2027年元旦假期值班安排",
+      "url": "https://soe.xidian.edu.cn/info/1095/18785.htm",
+      "date": "2026-12-31"
+    },
     {
       "id": "soe:18745",
       "source_id": "soe",

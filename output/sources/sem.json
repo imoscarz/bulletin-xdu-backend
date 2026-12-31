@@ -3,10 +3,17 @@
     "source_id": "sem",
     "name": "经济与管理学院",
     "url": "https://sem.xidian.edu.cn/tzgg.htm",
-    "last_scraped": "2026-12-31T05:43:54.417199Z",
-    "total_notices": 129
+    "last_scraped": "2026-12-31T14:08:34.359051Z",
+    "total_notices": 130
   },
   "notices": [
+    {
+      "id": "sem:16021",
+      "source_id": "sem",
+      "title": "经济与管理学院2027年元旦假期值班安排表",
+      "url": "https://sem.xidian.edu.cn/info/1536/16021.htm",
+      "date": "2026-12-31"
+    },
     {
       "id": "sem:15611",
       "source_id": "sem",

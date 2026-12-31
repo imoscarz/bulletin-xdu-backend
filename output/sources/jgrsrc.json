@@ -3,10 +3,17 @@
     "source_id": "jgrsrc",
     "name": "人才招聘",
     "url": "https://jgrsrc.xidian.edu.cn/index/tzgg.htm",
-    "last_scraped": "2026-12-31T05:44:10.119890Z",
-    "total_notices": 115
+    "last_scraped": "2026-12-31T14:08:58.700897Z",
+    "total_notices": 116
   },
   "notices": [
+    {
+      "id": "jgrsrc:19158",
+      "source_id": "jgrsrc",
+      "title": "党委教师工作部/人力资源部2027年元旦假期值班表",
+      "url": "https://jgrsrc.xidian.edu.cn/info/1067/19158.htm",
+      "date": "2026-12-31"
+    },
     {
       "id": "jgrsrc:19118",
       "source_id": "jgrsrc",

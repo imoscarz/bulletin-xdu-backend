@@ -3,10 +3,17 @@
     "source_id": "cs",
     "name": "计算机科学与技术学院",
     "url": "https://cs.xidian.edu.cn/tzgg.htm",
-    "last_scraped": "2026-12-31T05:43:44.194539Z",
-    "total_notices": 156
+    "last_scraped": "2026-12-31T14:08:17.727684Z",
+    "total_notices": 157
   },
   "notices": [
+    {
+      "id": "cs:26974",
+      "source_id": "cs",
+      "title": "计算机科学与技术学院2027年元旦假期值班安排表",
+      "url": "https://cs.xidian.edu.cn/info/1003/26974.htm",
+      "date": "2026-12-31"
+    },
     {
       "id": "cs:26924",
       "source_id": "cs",

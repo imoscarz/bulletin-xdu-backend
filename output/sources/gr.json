@@ -3,10 +3,17 @@
     "source_id": "gr",
     "name": "研究生院",
     "url": "https://gr.xidian.edu.cn/tzgg1.htm",
-    "last_scraped": "2026-12-31T05:44:08.266917Z",
-    "total_notices": 142
+    "last_scraped": "2026-12-31T14:08:56.290389Z",
+    "total_notices": 143
   },
   "notices": [
+    {
+      "id": "gr:22334",
+      "source_id": "gr",
+      "title": "研究生院/卓越工程师学院2027年（元旦）值班安排表",
+      "url": "https://gr.xidian.edu.cn/info/1073/22334.htm",
+      "date": "2026-12-31"
+    },
     {
       "id": "gr:22274",
       "source_id": "gr",
