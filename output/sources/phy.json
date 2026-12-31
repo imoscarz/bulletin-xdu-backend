@@ -3,10 +3,31 @@
     "source_id": "phy",
     "name": "物理与光电工程学院",
     "url": "https://phy.xidian.edu.cn/tzgg.htm",
-    "last_scraped": "2026-12-30T23:47:14.194486Z",
-    "total_notices": 178
+    "last_scraped": "2026-12-31T05:43:50.848226Z",
+    "total_notices": 181
   },
   "notices": [
+    {
+      "id": "phy:13103",
+      "source_id": "phy",
+      "title": "物理学院2027年元旦假期值班安排表",
+      "url": "https://phy.xidian.edu.cn/info/1012/13103.htm",
+      "date": "2026-12-31"
+    },
+    {
+      "id": "phy:13093",
+      "source_id": "phy",
+      "title": "物理学院2027年第一批攻读博士学位研究生招生复试工作安排的通知",
+      "url": "https://phy.xidian.edu.cn/info/1012/13093.htm",
+      "date": "2026-12-31"
+    },
+    {
+      "id": "phy:13083",
+      "source_id": "phy",
+      "title": "科研协作项目公示信息20261230-1",
+      "url": "https://phy.xidian.edu.cn/info/1012/13083.htm",
+      "date": "2026-12-30"
+    },
     {
       "id": "phy:13063",
       "source_id": "phy",

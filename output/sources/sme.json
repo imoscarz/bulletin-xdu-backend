@@ -3,16 +3,30 @@
     "source_id": "sme",
     "name": "集成电路学部",
     "url": "https://sme.xidian.edu.cn/plus/list.php?tid=6",
-    "last_scraped": "2026-12-30T23:47:49.781893Z",
-    "total_notices": 389
+    "last_scraped": "2026-12-31T05:44:50.088006Z",
+    "total_notices": 391
   },
   "notices": [
+    {
+      "id": "sme:3871",
+      "source_id": "sme",
+      "title": "科研协作信息公示",
+      "url": "https://sme.xidian.edu.cn/html/tzgg/keyangongshi/2026/1231/3871.html",
+      "date": "2026-12-30"
+    },
     {
       "id": "sme:3869",
       "source_id": "sme",
       "title": "集成电路学部2027年元旦假期值班安排",
       "url": "https://sme.xidian.edu.cn/html/tzgg/2026/1230/3869.html",
       "date": "2026-12-30"
+    },
+    {
+      "id": "sme:3870",
+      "source_id": "sme",
+      "title": "科研协作信息公示",
+      "url": "https://sme.xidian.edu.cn/html/tzgg/keyangongshi/2026/1231/3870.html",
+      "date": "2026-12-29"
     },
     {
       "id": "sme:3868",
